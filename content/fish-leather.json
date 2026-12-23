@@ -29,7 +29,7 @@
         "image": "/images/fish-leather/material-tai.jpg"
       },
       {
-        "jp": "ヒラマサ",
+        "jp": "平政",
         "en": "Yellowtail amberjack",
         "desc": "きめ細かくなめらかな肌ざわり。しなやかで、小物づくりに向いています。",
         "image": "/images/fish-leather/material-hiramasa.jpg"
@@ -50,7 +50,7 @@
   "products": {
     "eyebrow": "Products",
     "title": "世界にひとつの、革小物。",
-    "lead": "一点ずつ手づくりのため、鱗の模様はすべて異なります。素材は壱岐の真鯛とヒラマサ、カラーは黒のみです。",
+    "lead": "一点ずつ手づくりのため、鱗の模様はすべて異なります。素材は壱岐の真鯛と平政、カラーは黒のみです。",
     "items": [
       {
         "slug": "keyholder-tag",
@@ -59,7 +59,7 @@
         "line": "はじめての一枚に。贈り物にも。",
         "price": "¥3,800（税込）",
         "size": "約 W30 × H105 mm",
-        "material": "フィッシュレザー（壱岐産 真鯛 / ヒラマサ）",
+        "material": "フィッシュレザー（壱岐産 真鯛 / 平政）",
         "desc": "壱岐の海の魚皮からつくった、タグ型のキーホルダー。はじめてのフィッシュレザーに、贈り物に。鍵やバッグに付けるたび、鱗の模様が海の記憶を思い出させてくれます。",
         "images": [
           "/images/fish-leather/keyholder-tag/01.jpg",
@@ -76,7 +76,7 @@
         "line": "鍵やバッグに、さりげなく海の記憶を。",
         "price": "¥3,800（税込）",
         "size": "約 W25 × H86 mm",
-        "material": "フィッシュレザー（壱岐産 真鯛 / ヒラマサ）",
+        "material": "フィッシュレザー（壱岐産 真鯛 / 平政）",
         "desc": "丸みのあるフープ型のキーホルダー。革の柔らかさが手のひらにやさしく馴染みます。",
         "images": [
           "/images/fish-leather/keyholder-hoop/01.jpg",
@@ -104,13 +104,13 @@
       },
       {
         "slug": "card-case-hiramasa",
-        "name": "名刺入れ ヒラマサ",
+        "name": "名刺入れ 平政",
         "en": "Card case / Yellowtail amberjack",
-        "line": "きめ細かな肌ざわりの、ヒラマサの名刺入れ。",
+        "line": "きめ細かな肌ざわりの、平政の名刺入れ。",
         "price": "¥28,500（税込）",
         "size": "約 W112 × H76 × D12 mm",
-        "material": "フィッシュレザー（壱岐産 ヒラマサ）",
-        "desc": "しなやかで肌ざわりのいいヒラマサ革の名刺入れ。落ち着いた表情で、日々の仕事にそっと寄り添います。",
+        "material": "フィッシュレザー（壱岐産 平政）",
+        "desc": "しなやかで肌ざわりのいい平政革の名刺入れ。落ち着いた表情で、日々の仕事にそっと寄り添います。",
         "images": [
           "/images/fish-leather/card-case-hiramasa/01.jpg",
           "/images/fish-leather/card-case-hiramasa/02.jpg",
@@ -138,13 +138,13 @@
       },
       {
         "slug": "l-zip-wallet-hiramasa",
-        "name": "L字ファスナー財布 ヒラマサ",
+        "name": "L字ファスナー財布 平政",
         "en": "L-zip wallet / Yellowtail amberjack",
-        "line": "毎日の相棒に、ヒラマサのしなやかな表情を。",
+        "line": "毎日の相棒に、平政のしなやかな表情を。",
         "price": "¥38,500（税込）",
         "size": "約 W110 × H100 × D20 mm",
-        "material": "フィッシュレザー（壱岐産 ヒラマサ）",
-        "desc": "小ぶりで扱いやすいL字ファスナー財布。ヒラマサ革のきめ細かな質感を、手のひらに毎日連れて歩ける一点です。",
+        "material": "フィッシュレザー（壱岐産 平政）",
+        "desc": "小ぶりで扱いやすいL字ファスナー財布。平政革のきめ細かな質感を、手のひらに毎日連れて歩ける一点です。",
         "images": [
           "/images/fish-leather/l-zip-wallet-hiramasa/01.jpg",
           "/images/fish-leather/l-zip-wallet-hiramasa/02.jpg",
@@ -168,7 +168,7 @@
   "faq": [
     {
       "q": "どんな魚の皮でも革にできますか？",
-      "a": "皮の厚みや脂の量によって向き不向きがあります。壱岐でよく揚がる真鯛・ヒラマサはとくに適していますが、それ以外の魚種もまずはLINEでご相談ください。"
+      "a": "皮の厚みや脂の量によって向き不向きがあります。壱岐でよく揚がる真鯛・平政はとくに適していますが、それ以外の魚種もまずはLINEでご相談ください。"
     },
     {
       "q": "釣った魚の皮はどう保存すればいいですか？",
